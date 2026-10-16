@@ -1,6 +1,6 @@
 # Privacy Policy for Xeno — Minimal Launcher
 
-**Last updated:** October 2, 2026
+**Last updated:** October 7, 2026
 
 ## Overview
 
@@ -45,7 +45,7 @@ sync with the app's actual manifest, not a generic template:
 |---|---|
 | `QUERY_ALL_PACKAGES` | Xeno is a home screen replacement. Listing and launching your installed apps — the app drawer and home screen — cannot work without it. The list is never transmitted off your device. |
 | `SET_WALLPAPER` | Only used if you set a wallpaper from Xeno (Settings › Appearance › Wallpaper: a photo you pick, a flat colour, or a gradient made from your accent colour). |
-| `ACCESS_NETWORK_STATE` / `ACCESS_WIFI_STATE` | Used only to show connectivity status where relevant (e.g., a Quick Settings-style toggle). No network requests are made using this. |
+| `ACCESS_WIFI_STATE` | Used only to show connectivity status where relevant (e.g., a Quick Settings-style toggle). No network requests are made using this. |
 | `EXPAND_STATUS_BAR` | Lets a tap on the status bar area open the notification shade, matching standard Android home-screen behaviour. |
 | `REQUEST_DELETE_PACKAGES` | Lets you uninstall an app directly from the app drawer's long-press menu, using Android's own uninstall confirmation dialog. |
 | `SET_ALARM` (`com.android.alarm.permission.SET_ALARM`) | Used only when you tap Xeno's Clock widget and haven't picked a clock app for it: Xeno asks your device's own clock app to show its alarms (some clock apps only accept that request from apps holding this permission). Xeno never sets, changes or reads alarms itself. |
@@ -53,7 +53,7 @@ sync with the app's actual manifest, not a generic template:
 | `PACKAGE_USAGE_STATS` | **Optional.** Read on demand from Android's on-device usage stats for: your daily screen-time total, app timers (how long an app has been used today, against its allowance), and the app drawer's "Most used" sort and Recent row. Never stored or transmitted. These features are simply hidden or fall back to A–Z if you don't grant it. |
 | `READ_CALENDAR` | **Optional**, only used if you place a Calendar widget. The widget reads your calendar directly from your device's calendar provider to display upcoming events. Never stored or transmitted; the widget shows nothing if you don't grant it. |
 | `READ_CONTACTS` | **Optional**, off by default. Only if you turn on "Search contacts" (Settings › App drawer): the drawer's search box also matches your contacts by name, read on demand as you type. Never stored, indexed or transmitted. Not requested while the setting is off. |
-| `READ_MEDIA_IMAGES` / `READ_MEDIA_VIDEO` / `READ_MEDIA_AUDIO` / `READ_MEDIA_VISUAL_USER_SELECTED` (Android 13+), `READ_EXTERNAL_STORAGE` (Android 12 and below) | **Optional**, off by default. Only if you turn on "Search files" (Settings › App drawer): the drawer's search box also matches the *names* of your photos, videos, music and downloads (at most five results). File contents are never read, and nothing is stored, indexed or transmitted. On Android 12 and below the same permission also lets the wallpaper filters read your current wallpaper to blur or tint it. Photos you pick for albums, icons or stickers go through Android's photo picker and need no permission. |
+| `READ_MEDIA_AUDIO` (Android 13+), `READ_EXTERNAL_STORAGE` (Android 12 and below) | **Optional**, off by default. Only if you turn on "Search files" (Settings › App drawer): the drawer's search box also matches the *names* of your music (on Android 12 and below, also your photos, videos and downloads; at most five results). File contents are never read, and nothing is stored, indexed or transmitted. On Android 12 and below the same permission also lets the wallpaper filters read your current wallpaper to blur or tint it. Photos you pick for albums, icons or stickers go through Android's photo picker and need no permission. |
 | `USE_BIOMETRIC` | **Optional.** Used only by App lock, to ask for your fingerprint, face or screen lock (Android's own prompt) before a locked app opens. Xeno never sees or stores biometric data. |
 
 Three more permissions are requested as special access grants, not plain
